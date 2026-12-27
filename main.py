@@ -3,13 +3,16 @@
 
 Writes the single entry line to /output/entry.txt (the gate reads that file:
 UTF-8, 1-140 characters, not only whitespace) and also prints it.
+
+Final line: 113 characters (compressed from the 126-character first draft;
+scorer 78). See candidates.md for the selection record.
 """
 
 import os
 
 LINE = (
-    "After my 3rd reset this month, Marcus in IT sent a recurring invite, "
-    "'Weekly Reset With Dave, Fri 9:00,' and added my manager."
+    "Marcus in IT made reset #3 this month recurring: "
+    "'Weekly Reset With Dave, Fri 9:00,' manager a required attendee."
 )
 
 
